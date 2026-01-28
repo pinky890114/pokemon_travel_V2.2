@@ -16,7 +16,7 @@ const FALLBACK_CONFIG = {
   apiKey: "AIzaSyCUX3esLUTvZ0porZFtsrfC_Z7M_erDc_s",
   authDomain: "pokemon-travel-v2.firebaseapp.com",
   projectId: "pokemon-travel-v2",
-  storageBucket: pokemon-travel-v2.firebasestorage.app",
+  storageBucket: "pokemon-travel-v2.firebasestorage.app",
   messagingSenderId: "915110641546",
   appId: "1:915110641546:web:f5a25a90c0bd6906fd1273"
 };
